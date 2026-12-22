@@ -110,3 +110,9 @@ Source: [University of Leipzig – Benchmark Datasets for Entity Resolution](htt
 Qwen Team. (2024). *Qwen2-7B-Instruct*. Hugging Face.
 
 https://huggingface.co/Qwen/Qwen2-7B-Instruct
+
+@article{qwen2,
+  title={Qwen2 Technical Report},
+  year={2024}
+}
+
