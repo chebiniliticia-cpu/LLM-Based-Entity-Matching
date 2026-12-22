@@ -72,7 +72,6 @@ These results show the model's ability to identify matching products.
 - Python
 - Pandas
 - Sparkly
-- Hugging Face Transformers
 - Qwen2-7B-Instruct
 - Google Colab
 - Jupyter Notebook
