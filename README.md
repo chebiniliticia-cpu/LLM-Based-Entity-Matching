@@ -104,3 +104,9 @@ The paper investigates how Large Language Models can be used for entity matching
 This project uses the Abt-Buy dataset, a publicly available benchmark dataset for product entity matching.
 
 Source: [University of Leipzig – Benchmark Datasets for Entity Resolution](https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution).
+
+**Language Model:**
+
+Qwen Team. (2024). *Qwen2-7B-Instruct*. Hugging Face.
+
+https://huggingface.co/Qwen/Qwen2-7B-Instruct
