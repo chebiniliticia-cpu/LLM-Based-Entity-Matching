@@ -99,3 +99,9 @@ This project is based on the following research paper:
 **Authors:** Tianshu Wang, Xiaoyang Chen, Hongyu Lin, Xuanang Chen, Xianpei Han, Hao Wang, Zhenyu Zeng, and Le Sun.
 
 The paper investigates how Large Language Models can be used for entity matching through different strategies.
+
+### Dataset Source
+
+This project uses the Abt-Buy dataset, a publicly available benchmark dataset for product entity matching.
+
+Source: [University of Leipzig – Benchmark Datasets for Entity Resolution](https://dbs.uni-leipzig.de/research/projects/benchmark-datasets-for-entity-resolution).
